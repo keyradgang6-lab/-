@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="ironmanpersian"
+version="2.0.0"
+displayName="Iron Man Persian"
+description='''A Persian Iron Man-inspired progression prototype for Minecraft Forge 1.20.1.'''
+[[dependencies.ironmanpersian]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.ironmanpersian]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
